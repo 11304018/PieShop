@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PieShop.API/PieShop.API.csproj" />
+  <Project Path="PieShop.Application/PieShop.Application.csproj" />
+  <Project Path="PieShop.Domain/PieShop.Domain.csproj" />
+  <Project Path="PieShop.Infrastructure/PieShop.Infrastructure.csproj" />
+</Solution>
